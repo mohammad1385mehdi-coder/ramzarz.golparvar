@@ -35,7 +35,7 @@ const cryptocurrencies = [
     launchYear: 2017,
     consensus: "Proof of Stake",
     maxSupply: 45000000000,
-    description: "پلتفرم بلاکچینی مبتنی بر تحقیقات علمی با تکرگز بر امنیت و مقیاس پذیری  ."
+    description: "پلتفرم بلاکچینی مبتنی بر تحقیقات علمی با تمرکز بر امنیت و مقیاس پذیری  ."
   },
   {
     name: "Solana",
